@@ -34,7 +34,7 @@ export default function AddNotePage() {
           <label>Content:</label><br />
           <textarea value={content} onChange={e => setContent(e.target.value)} required />
         </div>
-        <button className='btn btn-primary' type="submit"> ➕ Add Note</button>
+        <button className='btn btn-primary' type="submit"> ✔️ Save Note</button>
       </form>
     </div>
   );
